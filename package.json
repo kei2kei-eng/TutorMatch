@@ -1,0 +1,9 @@
+{
+  "name": "hk-tutor-match-api",
+  "version": "1.0.0",
+  "description": "Bridge API to fetch approved tutors from Airtable",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {}
+}
